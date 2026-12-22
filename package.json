@@ -1,0 +1,41 @@
+{
+  "name": "paper-trading-lab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TypeScript research tools for market replay, paper trading and ledger analysis.",
+  "type": "module",
+  "scripts": {
+    "scan": "tsx src/index.ts scan",
+    "replay:raw": "tsx src/index.ts replay:raw",
+    "replay:memory": "tsx src/index.ts replay:memory",
+    "replay:compare": "tsx src/index.ts replay:compare",
+    "memory:reset": "tsx src/index.ts memory:reset",
+    "memory:report": "tsx src/index.ts memory:report",
+    "backtest": "tsx src/index.ts backtest",
+    "watch": "tsx src/index.ts watch",
+    "signal": "tsx src/index.ts signal",
+    "market:scan": "tsx src/index.ts market:scan",
+    "market:watch": "tsx src/index.ts market:watch",
+    "lab:research": "tsx src/index.ts lab:research",
+    "broker:check": "tsx src/index.ts broker:check",
+    "trade:once": "tsx src/index.ts trade:once",
+    "trade:watch": "tsx src/index.ts trade:watch",
+    "evidence": "tsx src/index.ts evidence",
+    "orb:backtest": "tsx src/index.ts orb:backtest",
+    "orb:signal": "tsx src/index.ts orb:signal",
+    "orbpro:backtest": "tsx src/index.ts orbpro:backtest",
+    "orbpro:sweep": "tsx src/index.ts orbpro:sweep",
+    "orbpro:equity": "tsx src/index.ts orbpro:equity",
+    "dashboard": "tsx src/dashboard/server.ts",
+    "build": "tsc --noEmit",
+    "test": "tsx --test tests/*.test.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^26.1.1",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  },
+  "dependencies": {
+    "lightweight-charts": "^5.2.0"
+  }
+}
