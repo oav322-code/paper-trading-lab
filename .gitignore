@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+node_modules/
+data/
+backtest/
+backtest-results.md
+*.log
+*.csv
+*.jsonl
+*.pem
+*.key
+.DS_Store
+coverage/

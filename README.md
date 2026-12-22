@@ -1,5 +1,7 @@
 # Paper Trading Lab
 
+[![CI](https://github.com/oav322-code/paper-trading-lab/actions/workflows/ci.yml/badge.svg)](https://github.com/oav322-code/paper-trading-lab/actions/workflows/ci.yml) · [MIT license](LICENSE) · [Releases](https://github.com/oav322-code/paper-trading-lab/releases)
+
 Explore how a market signal becomes a simulated order. This TypeScript project combines historical replay, risk checks, a local dashboard and ledger analysis. Start with an empty ledger and run the tests without a brokerage account.
 
 ## Quick start
@@ -16,6 +18,18 @@ npm run evidence
 The build checks types without emitting JavaScript. A new checkout should report an empty ledger. The tests use fixtures and mock brokers.
 
 To open the dashboard, run `npm run dashboard` and visit [127.0.0.1:8787](http://127.0.0.1:8787). Use this exact host. Stop any running watch loop in the dashboard before closing the server with Ctrl+C.
+
+## Inside the dashboard
+
+The interface uses the label **Paper Trading Bot**. Both screenshots show a dry run without credentials. The broker error indicates that the account is disconnected.
+
+![Strategy Lab showing strategy parameters and execution restrictions](docs/images/strategy-lab.png)
+
+Strategy Lab lists the signal rules and their parameters. Research strategies cannot be enabled for execution from this page.
+
+![Local assistant with example questions and no connected market feed](docs/images/assistant.png)
+
+The assistant explains local signals using built-in rules. It does not call an AI provider.
 
 ## Choose an experiment
 
@@ -46,6 +60,8 @@ Backtests depend on assumptions about data quality, costs and fills. Simulated p
 
 ## Contributing
 
-Use a short-lived branch. Include a reproducible example and a regression test for behavior changes. Run `npm run build` and `npm test` before opening a pull request. Keep fixtures synthetic and preserve the paper-only broker restrictions. Report security issues privately to the maintainer. Never attach credentials, real orders or account screenshots.
+Follow the [contributor guide](CONTRIBUTING.md) to trace a duplicate-position rejection and run the test suite. See [security reporting](SECURITY.md) for sensitive issues.
 
-Charts use [Lightweight Charts™](https://www.tradingview.com/) © 2026 TradingView, Inc., under Apache 2.0.
+## License
+
+[MIT](LICENSE). Charts use [Lightweight Charts™](https://www.tradingview.com/) © 2026 TradingView, Inc., under Apache 2.0.
